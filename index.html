@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Portfolio Nguyễn Minh Đức — Moho 2D Animator. Showreel, dự án, kỹ năng After Effects, Premiere, Photoshop, Illustrator." />
+  <title>Nguyễn Minh Đức — Moho 2D Animator</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/images/avatar.jpg" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#hero">Nguyễn Minh Đức</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#showreel">Showreel</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Moho 2D Animator — Nguyễn Minh Đức</h1>
+        <p>Chuyên làm character animation, cutout rigs, motion graphics cho hoạt hình 2d dài tập và ngắn tập.</p>
+        <a class="btn" href="#showreel">Xem Showreel</a>
+        <a class="btn ghost" href="resume.pdf" download>Download CV</a>
+      </div>
+      <div class="hero-media">
+        <img src="avatar.jpg" alt="Avatar Nguyễn Minh Đức" class="avatar" />
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Giới Thiệu</h2>
+      <div class="about-grid">
+        <div>
+          <p>Mình là animator chuyên về Moho (Anime Studio), có kinh nghiệm rigging, lip-sync, timeline animation và compositing. Tôi làm việc với After Effects, Premiere Pro, Photoshop và Illustrator để hoàn thiện sản phẩm.</p>
+          <ul>
+            <li>3+ năm làm 2D animation</li>
+            <li>Quảng cáo, MV, series hoạt hình ngắn</li>
+            <li>Quản lý pipeline: storyboards → animatics → fix → final</li>
+          </ul>
+        </div>
+        <img src="assets/images/project1.jpg" alt="Ảnh minh họa công việc" class="about-pic" />
+      </div>
+    </div>
+  </section>
+
+<section id="skills" class="skills-section">
+  <div class="container">
+    <h2>Kỹ Năng</h2>
+    <div class="skills">
+      <div class="skill">
+        <img src="moho.png" alt="Moho" />
+        <h3>Moho (Anime Studio)</h3>
+        <p>Rigging, Smart Bones, Physics, Lip Sync</p>
+      </div>
+      <div class="skill">
+        <img src="ae.png" alt="After Effects" />
+        <h3>After Effects (AE)</h3>
+        <p>Motion graphics, compositing, expressions</p>
+      </div>
+      <div class="skill">
+        <img src="pr.png" alt="Premiere Pro" />
+        <h3>Premiere Pro (PR)</h3>
+        <p>Editing, color grading, deliverables</p>
+      </div>
+      <div class="skill">
+        <img src="pts.png" alt="Photoshop" />
+        <h3>Photoshop (PTS)</h3>
+        <p>Concept art, textures, layers for rigs</p>
+      </div>
+      <div class="skill">
+        <img src="ai.png" alt="Illustrator" />
+        <h3>Illustrator (AI)</h3>
+        <p>Vector assets, clean shapes for cutout rigs</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Dự án tiêu biểu</h2>
+      <div class="grid projects-grid">
+        <!-- Project card - copy cho mỗi dự án -->
+        <article class="card">
+          <img src="assets/images/project1.jpg" alt="Project 1 thumbnail" />
+          <div class="card-body">
+            <h3>Short Ad — Brand X</h3>
+            <p>Role: Lead Animator (Moho), Tools: Moho, AE, PR. Time: 3 weeks.</p>
+            <a href="#" class="small-btn">Xem chi tiết</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/images/project2.jpg" alt="Project 2 thumbnail" />
+          <div class="card-body">
+            <h3>Character Short — Series Y</h3>
+            <p>Role: Rigging + Animation, pipeline từ PSD → Moho → AE</p>
+            <a href="#" class="small-btn">Xem chi tiết</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="showreel" class="section">
+    <div class="container">
+      <h2>Showreel</h2>
+      <!-- Thẻ video: dùng mp4 local hoặc nhúng YouTube/Vimeo -->
+      <video controls playsinline style="max-width:100%;border-radius:8px;">
+        <source src="assets/video/showreel.mp4" type="video/mp4">
+        Trình duyệt của bạn không hỗ trợ video.
+      </video>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Liên hệ</h2>
+      <p>Email: <a href="mailto:you@example.com">ducn264@gmail.com</a> 
+      <p>Phone: 0389730028
+      <form id="contactForm" class="contact-form">
+        <input type="text" name="name" placeholder="Tên của bạn" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" rows="5" placeholder="Nội dung" required></textarea>
+        <button type="submit" class="btn">Gửi</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Nguyễn Minh Đức — Moho 2D Animator</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
